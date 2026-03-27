@@ -1,0 +1,48 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #ffe5ec, #fff0f3);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Tarjetas */
+.card {
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover */
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 25px;
+    padding: 10px;
+}
+
+/* Botones */
+.btn {
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+/* Hover botón */
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #6A0D25, #9c1538);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #6A0D25, #ff4d6d);
+}
+
+/* Texto principal */
+h3, h4, h5 {
+    color: #6A0D25;
+}
